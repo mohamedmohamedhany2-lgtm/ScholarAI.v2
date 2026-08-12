@@ -393,3 +393,81 @@ body.dark .about-content{
     }
 
 }
+
+@media (max-width: 600px){
+
+    .chat-header{
+        padding:15px 10px;
+    }
+
+    .chat-header h2{
+        font-size:20px;
+    }
+
+    .chat-header p{
+        font-size:13px;
+    }
+
+    .mode-toggle{
+        gap:6px;
+    }
+
+    .mode-btn{
+        padding:7px 12px;
+        font-size:12px;
+    }
+
+    .chat-box{
+        padding:15px 10px;
+    }
+
+    .message{
+        max-width:85%;
+        padding:12px;
+        font-size:14px;
+    }
+
+    .avatar{
+        width:35px;
+        height:35px;
+        font-size:16px;
+        margin-right:8px;
+    }
+
+    .user-message .avatar{
+        margin-left:8px;
+        margin-right:0;
+    }
+
+    .suggestions{
+        padding:10px;
+        gap:7px;
+    }
+
+    .suggestions button{
+        padding:8px 12px;
+        font-size:12px;
+    }
+
+    .input-area{
+        padding:10px;
+        gap:8px;
+    }
+
+    .input-area textarea{
+        height:50px;
+        padding:12px;
+        font-size:14px;
+    }
+
+    .input-area button{
+        width:50px;
+        font-size:18px;
+    }
+
+    .about-content{
+        padding:20px;
+        max-height:85vh;
+        overflow-y:auto;
+    }
+}
