@@ -413,6 +413,16 @@ function showAbout() {
 
     document.getElementById("aboutModal").style.display = "flex";
 
+    if (window.innerWidth <= 900) {
+
+        const sidebar = document.querySelector(".sidebar");
+
+        if (sidebar) {
+            sidebar.classList.remove("mobile-open");
+        }
+
+    }
+
 }
 
 function closeAbout() {
@@ -438,3 +448,36 @@ window.onclick = function(event){
 ========================= */
 
 setMode(currentMode);
+
+/* =========================
+Mobile Sidebar
+========================= */
+
+function toggleMobileSidebar() {
+
+    const sidebar = document.querySelector(".sidebar");
+
+    if (sidebar) {
+        sidebar.classList.toggle("mobile-open");
+    }
+
+}
+
+document.addEventListener("click", function(event) {
+
+    if (window.innerWidth > 900) return;
+
+    const sidebar = document.querySelector(".sidebar");
+    const menuButton = document.querySelector(".mobile-menu-btn");
+
+    if (!sidebar || !menuButton) return;
+
+    if (
+        sidebar.classList.contains("mobile-open") &&
+        !sidebar.contains(event.target) &&
+        !menuButton.contains(event.target)
+    ) {
+        sidebar.classList.remove("mobile-open");
+    }
+
+});
